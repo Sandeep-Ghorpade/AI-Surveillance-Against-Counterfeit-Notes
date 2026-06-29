@@ -24,8 +24,8 @@ pydantic-settings==2.1.0
 python-dotenv==1.0.0
 
 # ── AI / ML ───────────────────────────────────────────────────
-torch==2.1.2
-torchvision==0.16.2
+torch==2.5.1
+torchvision==0.20.1
 ultralytics==8.0.235
 
 # ── Image Processing ─────────────────────────────────────────

@@ -33,7 +33,7 @@ const Navbar = () => {
               <HiCurrencyRupee className="w-6 h-6 text-blue-800" />
             </div>
             <span className="text-xl font-bold bg-gradient-to-r from-orange-500 via-blue-600 to-green-600 bg-clip-text text-transparent hidden sm:block">
-              CurrencyAI
+              Ai Surveillance Against Counterfeit Notes
             </span>
           </Link>
 

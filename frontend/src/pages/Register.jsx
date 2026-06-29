@@ -48,7 +48,7 @@ const Register = () => {
             <HiCurrencyRupee className="w-9 h-9 text-white" />
           </div>
           <h1 className="text-3xl font-bold text-gray-900">Create Account</h1>
-          <p className="text-gray-500 mt-2">Join CurrencyAI for smart currency detection</p>
+          <p className="text-gray-500 mt-2">Join Ai Surveillance Against Counterfeit Notes for smart currency detection</p>
         </div>
 
         {/* Form */}

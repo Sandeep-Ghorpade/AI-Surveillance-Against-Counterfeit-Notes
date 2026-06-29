@@ -176,7 +176,7 @@ const Home = () => {
         <div className="max-w-7xl mx-auto px-4 text-center">
           <div className="flex items-center justify-center space-x-2 mb-4">
             <HiCurrencyRupee className="w-6 h-6 text-blue-400" />
-            <span className="text-xl font-bold text-white">CurrencyAI</span>
+            <span className="text-xl font-bold text-white"> Ai Surveillance Against Counterfeit Notes</span>
           </div>
           <p className="text-sm mb-4">Indian Currency Detection System powered by YOLOv8 + ResNet50 + OCR</p>
           <p className="text-xs text-gray-500">© 2026 CurrencyAI. Built with FastAPI, React, PyTorch.</p>

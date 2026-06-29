@@ -190,8 +190,3 @@ Live-Currency-detection-/
 | Port 8000 already in use | Change `PORT=8001` in `.env` and update frontend API URL |
 | Google Vision API error | Check your `GOOGLE_VISION_API_KEY` in `.env` |
 
----
-
-## 📞 Support
-
-For any issues, contact the development team.
